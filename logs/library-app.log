@@ -1,0 +1,164 @@
+[2026-05-28 12:37:47] [INFO] [org.hibernate.validator.internal.util.Version] - HV000001: Hibernate Validator 9.0.1.Final
+[2026-05-28 12:37:47] [INFO] [re.exam.JwsSs13ExamApplication] - Starting JwsSs13ExamApplication using Java 17.0.18 with PID 56786 (/Users/cachiu/Desktop/JWS_SS13_Exam/build/classes/java/main started by cachiu in /Users/cachiu/Desktop/JWS_SS13_Exam)
+[2026-05-28 12:37:47] [DEBUG] [re.exam.JwsSs13ExamApplication] - Running with Spring Boot v4.0.6, Spring v7.0.7
+[2026-05-28 12:37:47] [INFO] [re.exam.JwsSs13ExamApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:37:47] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+[2026-05-28 12:37:47] [INFO] [org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor] - For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+[2026-05-28 12:37:47] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:37:47] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 15 ms. Found 1 JPA repository interface.
+[2026-05-28 12:37:47] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:37:47] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:37:47] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 12:37:47] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/11.0.21]
+[2026-05-28 12:37:47] [INFO] [org.springframework.boot.web.context.servlet.WebApplicationContextInitializer] - Root WebApplicationContext: initialization completed in 463 ms
+[2026-05-28 12:37:47] [INFO] [org.hibernate.orm.jpa] - HHH008540: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 12:37:47] [INFO] [org.hibernate.orm.core] - HHH000001: Hibernate ORM core version 7.2.12.Final
+[2026-05-28 12:37:47] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 12:37:47] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-05-28 12:37:48] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@29a70f11
+[2026-05-28 12:37:48] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-05-28 12:37:48] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 12:37:48] [INFO] [org.hibernate.orm.connections.pooling] - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/exam_ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.6
+	Default catalog/schema: exam_ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 12:37:48] [INFO] [org.hibernate.orm.core] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 12:37:48] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:37:48] [INFO] [org.springframework.data.jpa.repository.query.QueryEnhancerFactories] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-05-28 12:37:48] [WARN] [org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 12:37:49] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:37:49] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path '/'
+[2026-05-28 12:37:49] [INFO] [re.exam.JwsSs13ExamApplication] - Started JwsSs13ExamApplication in 2.097 seconds (process running for 2.563)
+[2026-05-28 12:39:10] [INFO] [org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/]] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[2026-05-28 12:39:10] [INFO] [org.springframework.web.servlet.DispatcherServlet] - Initializing Servlet 'dispatcherServlet'
+[2026-05-28 12:39:10] [INFO] [org.springframework.web.servlet.DispatcherServlet] - Completed initialization in 3 ms
+[2026-05-28 12:39:10] [INFO] [re.exam.aspect.BookServiceAspect] - Method: findAll | Args: []
+[2026-05-28 12:39:10] [DEBUG] [re.exam.service.impl.BookServiceImpl] - findAll - no params
+[2026-05-28 12:39:10] [INFO] [re.exam.service.impl.BookServiceImpl] - findAll - total: 0
+[2026-05-28 12:39:10] [INFO] [re.exam.aspect.BookServiceAspect] - Method: findAll | Result: []
+[2026-05-28 12:40:04] [INFO] [re.exam.aspect.BookServiceAspect] - Method: save | Args: [BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:04] [DEBUG] [re.exam.service.impl.BookServiceImpl] - save - body: BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:04] [INFO] [re.exam.service.impl.BookServiceImpl] - save - created: Book(id=1, title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:04] [INFO] [re.exam.aspect.BookServiceAspect] - Method: save | Result: Book(id=1, title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:07] [INFO] [re.exam.aspect.BookServiceAspect] - Method: findAll | Args: []
+[2026-05-28 12:40:07] [DEBUG] [re.exam.service.impl.BookServiceImpl] - findAll - no params
+[2026-05-28 12:40:07] [INFO] [re.exam.service.impl.BookServiceImpl] - findAll - total: 1
+[2026-05-28 12:40:07] [INFO] [re.exam.aspect.BookServiceAspect] - Method: findAll | Result: [Book(id=1, title=book1, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:19] [INFO] [re.exam.aspect.BookServiceAspect] - Method: putUpdate | Args: [2, BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:19] [DEBUG] [re.exam.service.impl.BookServiceImpl] - putUpdate - id: 2, body: BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:19] [ERROR] [re.exam.service.impl.BookServiceImpl] - putUpdate - Book not found
+[2026-05-28 12:40:19] [ERROR] [re.exam.aspect.BookServiceAspect] - Method: putUpdate | Exception: Book not found
+[2026-05-28 12:40:19] [WARN] [org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver] - Resolved [re.exam.exception.ResourceNotFoundException: Book not found]
+[2026-05-28 12:40:21] [INFO] [re.exam.aspect.BookServiceAspect] - Method: putUpdate | Args: [1, BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:21] [DEBUG] [re.exam.service.impl.BookServiceImpl] - putUpdate - id: 1, body: BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:21] [INFO] [re.exam.service.impl.BookServiceImpl] - putUpdate - updated: Book(id=1, title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:21] [INFO] [re.exam.aspect.BookServiceAspect] - Method: putUpdate | Result: Book(id=1, title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:24] [INFO] [re.exam.aspect.BookServiceAspect] - Method: putUpdate | Args: [1, BookRequestDTO(title=book12, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:24] [DEBUG] [re.exam.service.impl.BookServiceImpl] - putUpdate - id: 1, body: BookRequestDTO(title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:24] [INFO] [re.exam.service.impl.BookServiceImpl] - putUpdate - updated: Book(id=1, title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:24] [INFO] [re.exam.aspect.BookServiceAspect] - Method: putUpdate | Result: Book(id=1, title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:27] [INFO] [re.exam.aspect.BookServiceAspect] - Method: patchUpdate | Args: [1, BookRequestDTO(title=book12, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:27] [DEBUG] [re.exam.service.impl.BookServiceImpl] - patchUpdate - id: 1, body: BookRequestDTO(title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:27] [INFO] [re.exam.service.impl.BookServiceImpl] - patchUpdate - updated: Book(id=1, title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:27] [INFO] [re.exam.aspect.BookServiceAspect] - Method: patchUpdate | Result: Book(id=1, title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:30] [INFO] [re.exam.aspect.BookServiceAspect] - Method: patchUpdate | Args: [1, BookRequestDTO(title=null, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:30] [DEBUG] [re.exam.service.impl.BookServiceImpl] - patchUpdate - id: 1, body: BookRequestDTO(title=null, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:30] [INFO] [re.exam.service.impl.BookServiceImpl] - patchUpdate - updated: Book(id=1, title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:30] [INFO] [re.exam.aspect.BookServiceAspect] - Method: patchUpdate | Result: Book(id=1, title=book12, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:32] [INFO] [re.exam.aspect.BookServiceAspect] - Method: patchUpdate | Args: [1, BookRequestDTO(title=null, author=huy21, category=comic, quantity=10.0)]
+[2026-05-28 12:40:32] [DEBUG] [re.exam.service.impl.BookServiceImpl] - patchUpdate - id: 1, body: BookRequestDTO(title=null, author=huy21, category=comic, quantity=10.0)
+[2026-05-28 12:40:32] [INFO] [re.exam.service.impl.BookServiceImpl] - patchUpdate - updated: Book(id=1, title=book12, author=huy21, category=comic, quantity=10.0)
+[2026-05-28 12:40:32] [INFO] [re.exam.aspect.BookServiceAspect] - Method: patchUpdate | Result: Book(id=1, title=book12, author=huy21, category=comic, quantity=10.0)
+[2026-05-28 12:40:35] [INFO] [re.exam.aspect.BookServiceAspect] - Method: delete | Args: [1]
+[2026-05-28 12:40:35] [DEBUG] [re.exam.service.impl.BookServiceImpl] - delete - id: 1
+[2026-05-28 12:40:35] [INFO] [re.exam.service.impl.BookServiceImpl] - delete - deleted id: 1
+[2026-05-28 12:40:35] [INFO] [re.exam.aspect.BookServiceAspect] - Method: delete | Result: null
+[2026-05-28 12:40:41] [WARN] [org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver] - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+[2026-05-28 12:40:44] [INFO] [re.exam.aspect.BookServiceAspect] - Method: save | Args: [BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)]
+[2026-05-28 12:40:44] [DEBUG] [re.exam.service.impl.BookServiceImpl] - save - body: BookRequestDTO(title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:44] [INFO] [re.exam.service.impl.BookServiceImpl] - save - created: Book(id=2, title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:40:44] [INFO] [re.exam.aspect.BookServiceAspect] - Method: save | Result: Book(id=2, title=book1, author=huy, category=comic, quantity=10.0)
+[2026-05-28 12:44:24] [INFO] [org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener] - Restarting due to 6 class path changes (1 addition, 1 deletion, 4 modifications)
+[2026-05-28 12:44:24] [INFO] [org.springframework.boot.tomcat.GracefulShutdown] - Commencing graceful shutdown. Waiting for active requests to complete
+[2026-05-28 12:44:24] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Pausing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:44:24] [INFO] [org.springframework.boot.tomcat.GracefulShutdown] - Graceful shutdown complete
+[2026-05-28 12:44:24] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Stopping ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:44:24] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:44:24] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-05-28 12:44:24] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
+[2026-05-28 12:44:24] [INFO] [re.exam.JwsSs13ExamApplication] - Starting JwsSs13ExamApplication using Java 17.0.18 with PID 56786 (/Users/cachiu/Desktop/JWS_SS13_Exam/build/classes/java/main started by cachiu in /Users/cachiu/Desktop/JWS_SS13_Exam)
+[2026-05-28 12:44:24] [DEBUG] [re.exam.JwsSs13ExamApplication] - Running with Spring Boot v4.0.6, Spring v7.0.7
+[2026-05-28 12:44:24] [INFO] [re.exam.JwsSs13ExamApplication] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:44:24] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:44:24] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 2 ms. Found 1 JPA repository interface.
+[2026-05-28 12:44:24] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat initialized with port 8080 (http)
+[2026-05-28 12:44:24] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Initializing ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:44:24] [INFO] [org.apache.catalina.core.StandardService] - Starting service [Tomcat]
+[2026-05-28 12:44:24] [INFO] [org.apache.catalina.core.StandardEngine] - Starting Servlet engine: [Apache Tomcat/11.0.21]
+[2026-05-28 12:44:24] [INFO] [org.springframework.boot.web.context.servlet.WebApplicationContextInitializer] - Root WebApplicationContext: initialization completed in 109 ms
+[2026-05-28 12:44:24] [INFO] [org.hibernate.orm.jpa] - HHH008540: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 12:44:24] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 12:44:24] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-2 - Starting...
+[2026-05-28 12:44:24] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@269f097d
+[2026-05-28 12:44:24] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-2 - Start completed.
+[2026-05-28 12:44:24] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 12:44:24] [INFO] [org.hibernate.orm.connections.pooling] - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/exam_ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.6
+	Default catalog/schema: exam_ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 12:44:24] [INFO] [org.hibernate.orm.core] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 12:44:24] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:44:24] [WARN] [org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 12:44:25] [INFO] [org.apache.coyote.http11.Http11NioProtocol] - Starting ProtocolHandler ["http-nio-8080"]
+[2026-05-28 12:44:25] [INFO] [org.springframework.boot.tomcat.TomcatWebServer] - Tomcat started on port 8080 (http) with context path '/'
+[2026-05-28 12:44:25] [INFO] [re.exam.JwsSs13ExamApplication] - Started JwsSs13ExamApplication in 0.447 seconds (process running for 398.524)
+[2026-05-28 12:44:25] [INFO] [org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener] - Condition evaluation unchanged
+[2026-05-28 12:45:32] [INFO] [org.hibernate.validator.internal.util.Version] - HV000001: Hibernate Validator 9.0.1.Final
+[2026-05-28 12:45:32] [INFO] [re.exam.JwsSs13ExamApplicationTests] - Starting JwsSs13ExamApplicationTests using Java 17.0.18 with PID 57284 (started by cachiu in /Users/cachiu/Desktop/JWS_SS13_Exam)
+[2026-05-28 12:45:32] [DEBUG] [re.exam.JwsSs13ExamApplicationTests] - Running with Spring Boot v4.0.6, Spring v7.0.7
+[2026-05-28 12:45:32] [INFO] [re.exam.JwsSs13ExamApplicationTests] - No active profile set, falling back to 1 default profile: "default"
+[2026-05-28 12:45:32] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+[2026-05-28 12:45:32] [INFO] [org.springframework.data.repository.config.RepositoryConfigurationDelegate] - Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
+[2026-05-28 12:45:32] [INFO] [org.hibernate.orm.jpa] - HHH008540: Processing PersistenceUnitInfo [name: default]
+[2026-05-28 12:45:32] [INFO] [org.hibernate.orm.core] - HHH000001: Hibernate ORM core version 7.2.12.Final
+[2026-05-28 12:45:32] [INFO] [org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo] - No LoadTimeWeaver setup: ignoring JPA class transformer
+[2026-05-28 12:45:32] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Starting...
+[2026-05-28 12:45:33] [INFO] [com.zaxxer.hikari.pool.HikariPool] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@177302d6
+[2026-05-28 12:45:33] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Start completed.
+[2026-05-28 12:45:33] [WARN] [org.hibernate.orm.deprecation] - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+[2026-05-28 12:45:33] [INFO] [org.hibernate.orm.connections.pooling] - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/exam_ss13?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 9.6
+	Default catalog/schema: exam_ss13/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[2026-05-28 12:45:33] [INFO] [org.hibernate.orm.core] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[2026-05-28 12:45:33] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:45:33] [INFO] [org.springframework.data.jpa.repository.query.QueryEnhancerFactories] - Hibernate is in classpath; If applicable, HQL parser will be used.
+[2026-05-28 12:45:33] [WARN] [org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration] - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+[2026-05-28 12:45:33] [INFO] [re.exam.JwsSs13ExamApplicationTests] - Started JwsSs13ExamApplicationTests in 1.674 seconds (process running for 2.247)
+[2026-05-28 12:45:34] [INFO] [org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean] - Closing JPA EntityManagerFactory for persistence unit 'default'
+[2026-05-28 12:45:34] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown initiated...
+[2026-05-28 12:45:34] [INFO] [com.zaxxer.hikari.HikariDataSource] - HikariPool-1 - Shutdown completed.
